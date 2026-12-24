@@ -3,6 +3,7 @@
   <img src="https://img.shields.io/badge/Genkit-AI-4285F4?style=flat&logo=google&logoColor=white" alt="Genkit">
   <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/License-MIT-green?style=flat" alt="MIT">
+  <a href="https://github.com/Avyakta-1/farm-pulse/actions"><img src="https://img.shields.io/github/actions/workflow/status/Avyakta-1/farm-pulse/ci.yml?branch=main&style=flat&label=CI" alt="CI"></a>
 </p>
 
 # Farm Pulse
@@ -55,7 +56,7 @@ Precision agriculture intelligence. One dashboard for your entire operation — 
 ## Setup
 
 ```bash
-git clone https://github.com/Kumar-Gaurav-1/farm-pulse.git
+git clone https://github.com/Avyakta-1/farm-pulse.git
 cd farm-pulse
 npm install
 cp .env.example .env    # Add your Gemini API key
